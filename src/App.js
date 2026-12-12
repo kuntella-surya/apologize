@@ -1,24 +1,12 @@
-import logo from './logo.svg';
-import './App.css';
+import SorryPage from "./sorry";
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <SorryPage
+      messages={[
+        "please okasari purthi ga vinu.nitho matladali ane ala chesa mana cls aite matladav ane ila chesa games adukundham ani em kadhu ide nijam asala nuvu reply istav anuko le naku sudden ge iche sariki em chepalo telika ala abadham ada nenu 10 days ke chepedham anukuna nuvu serious avutav and matladav ani chepaledu and nenu chala confuse ava teliyani vala tho matladaru ga evvaru anta anukuna telsu emo anukuna sry kshaminchu 🙏  nijam ga nenu evvariki chepaledu nee gurinchi telsukundham ani kata em kadhu nee gurinchi nuve chepukunav gurthuchesko ",
+      ]}
+    />
   );
 }
 
