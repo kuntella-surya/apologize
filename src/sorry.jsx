@@ -105,7 +105,7 @@ function SorryBoy({ personIndex, reducedMotion }) {
 
 function createSparkles() {
   // Small praying / pleading hands drift through the background.
-  const glyphs = ["🙏", "🤌", "🥺 ",, "🤌", "🥺 ","🙏"];
+  const glyphs = ["🙏", "🤌", "🥺 ", "🤌", "🥺 ", "🙏"];
 
   return Array.from({ length: 14 }, (_, index) => ({
     id: index,
@@ -157,10 +157,12 @@ export default function SorryPage({
   }, []);
 
   useEffect(() => {
+    const timers = burstTimers.current;
+
     return () => {
       if (transitionTimer.current) window.clearTimeout(transitionTimer.current);
-      burstTimers.current.forEach((timer) => window.clearTimeout(timer));
-      burstTimers.current.clear();
+      timers.forEach((timer) => window.clearTimeout(timer));
+      timers.clear();
     };
   }, []);
 
